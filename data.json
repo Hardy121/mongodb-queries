@@ -1,0 +1,571 @@
+[
+    {
+        "name": "hardik",
+        "age": 20,
+        "class": 12,
+        "hobbies": [
+            "anime",
+            "cooking"
+        ],
+        "docs": {
+            "pancard": true,
+            "adharcard": true
+        },
+        "experience": [
+            {
+                "company": "paytm",
+                "duration": 2
+            },
+            {
+                "company": "swiggy",
+                "duration": 1
+            }
+        ]
+    },
+    {
+        "name": "arjun",
+        "age": 18,
+        "class": 11,
+        "hobbies": [
+            "football",
+            "gaming"
+        ],
+        "docs": {
+            "pancard": false,
+            "adharcard": true
+        },
+        "experience": [
+            {
+                "company": "zomato",
+                "duration": 1
+            },
+            {
+                "company": "ola",
+                "duration": 2
+            },
+            {
+                "company": "flipkart",
+                "duration": 1
+            }
+        ]
+    },
+    {
+        "name": "meera",
+        "age": 19,
+        "class": 12,
+        "hobbies": [
+            "reading",
+            "painting"
+        ],
+        "docs": {
+            "pancard": true,
+            "adharcard": true
+        },
+        "experience": [
+            {
+                "company": "amazon",
+                "duration": 2
+            },
+            {
+                "company": "nykaa",
+                "duration": 1
+            }
+        ]
+    },
+    {
+        "name": "rahul",
+        "age": 21,
+        "class": "graduation",
+        "hobbies": [
+            "cricket",
+            "traveling"
+        ],
+        "docs": {
+            "pancard": true,
+            "adharcard": false
+        },
+        "experience": [
+            {
+                "company": "byjus",
+                "duration": 1
+            },
+            {
+                "company": "swiggy",
+                "duration": 2
+            }
+        ]
+    },
+    {
+        "name": "simran",
+        "age": 20,
+        "class": "graduation",
+        "hobbies": [
+            "dancing",
+            "music"
+        ],
+        "docs": {
+            "pancard": true,
+            "adharcard": true
+        },
+        "experience": [
+            {
+                "company": "uber",
+                "duration": 2
+            },
+            {
+                "company": "paytm",
+                "duration": 1
+            },
+            {
+                "company": "myntra",
+                "duration": 1
+            }
+        ]
+    },
+    {
+        "name": "hardik",
+        "age": 20,
+        "class": 12,
+        "hobbies": [
+            "anime",
+            "cooking"
+        ],
+        "docs": {
+            "pancard": true,
+            "adharcard": true
+        },
+        "experience": [
+            {
+                "company": "paytm",
+                "duration": 2
+            },
+            {
+                "company": "swiggy",
+                "duration": 1
+            },
+            {
+                "company": "tcs",
+                "duration": 1
+            }
+        ]
+    },
+    {
+        "name": "arjun",
+        "age": 18,
+        "class": 11,
+        "hobbies": [
+            "football",
+            "gaming"
+        ],
+        "docs": {
+            "pancard": false,
+            "adharcard": true
+        },
+        "experience": [
+            {
+                "company": "zomato",
+                "duration": 1
+            },
+            {
+                "company": "ola",
+                "duration": 2
+            },
+            {
+                "company": "flipkart",
+                "duration": 1
+            }
+        ]
+    },
+    {
+        "name": "meera",
+        "age": 19,
+        "class": 12,
+        "hobbies": [
+            "reading",
+            "painting"
+        ],
+        "docs": {
+            "pancard": true,
+            "adharcard": true
+        },
+        "experience": [
+            {
+                "company": "amazon",
+                "duration": 2
+            },
+            {
+                "company": "nykaa",
+                "duration": 1
+            }
+        ]
+    },
+    {
+        "name": "rahul",
+        "age": 21,
+        "class": "graduation",
+        "hobbies": [
+            "cricket",
+            "traveling"
+        ],
+        "docs": {
+            "pancard": true,
+            "adharcard": false
+        },
+        "experience": [
+            {
+                "company": "byjus",
+                "duration": 1
+            },
+            {
+                "company": "swiggy",
+                "duration": 2
+            },
+            {
+                "company": "infosys",
+                "duration": 1
+            }
+        ]
+    },
+    {
+        "name": "simran",
+        "age": 20,
+        "class": "graduation",
+        "hobbies": [
+            "dancing",
+            "music"
+        ],
+        "docs": {
+            "pancard": true,
+            "adharcard": true
+        },
+        "experience": [
+            {
+                "company": "uber",
+                "duration": 2
+            },
+            {
+                "company": "paytm",
+                "duration": 1
+            }
+        ]
+    },
+    {
+        "name": "ayush",
+        "age": 17,
+        "class": 10,
+        "hobbies": [
+            "cycling",
+            "gaming"
+        ],
+        "docs": {
+            "pancard": false,
+            "adharcard": true
+        },
+        "experience": [
+            {
+                "company": "wipro",
+                "duration": 1
+            },
+            {
+                "company": "myntra",
+                "duration": 2
+            }
+        ]
+    },
+    {
+        "name": "priya",
+        "age": 22,
+        "class": "graduation",
+        "hobbies": [
+            "yoga",
+            "blogging"
+        ],
+        "docs": {
+            "pancard": true,
+            "adharcard": true
+        },
+        "experience": [
+            {
+                "company": "dell",
+                "duration": 2
+            },
+            {
+                "company": "hp",
+                "duration": 1
+            },
+            {
+                "company": "amazon",
+                "duration": 1
+            }
+        ]
+    },
+    {
+        "name": "rohan",
+        "age": 19,
+        "class": 12,
+        "hobbies": [
+            "photography",
+            "football"
+        ],
+        "docs": {
+            "pancard": false,
+            "adharcard": true
+        },
+        "experience": [
+            {
+                "company": "ola",
+                "duration": 1
+            },
+            {
+                "company": "paytm",
+                "duration": 2
+            }
+        ]
+    },
+    {
+        "name": "hardik",
+        "age": 20,
+        "class": 12,
+        "hobbies": [
+            "anime",
+            "cooking"
+        ],
+        "docs": {
+            "pancard": true,
+            "adharcard": true
+        },
+        "experience": [
+            {
+                "company": "Paytm",
+                "duration": 2
+            },
+            {
+                "company": "Swiggy",
+                "duration": 1
+            }
+        ]
+    },
+    {
+        "name": "riya",
+        "age": 22,
+        "class": "B.Com",
+        "hobbies": [
+            "dancing",
+            "travelling"
+        ],
+        "docs": {
+            "pancard": true,
+            "adharcard": false
+        },
+        "experience": [
+            {
+                "company": "Zomato",
+                "duration": 1
+            },
+            {
+                "company": "Amazon",
+                "duration": 2
+            },
+            {
+                "company": "TCS",
+                "duration": 1
+            }
+        ]
+    },
+    {
+        "name": "arjun",
+        "age": 19,
+        "class": "B.Tech",
+        "hobbies": [
+            "gaming",
+            "football"
+        ],
+        "docs": {
+            "pancard": false,
+            "adharcard": true
+        },
+        "experience": [
+            {
+                "company": "Flipkart",
+                "duration": 1
+            },
+            {
+                "company": "Infosys",
+                "duration": 2
+            }
+        ]
+    },
+    {
+        "name": "meena",
+        "age": 24,
+        "class": "MBA",
+        "hobbies": [
+            "painting",
+            "reading"
+        ],
+        "docs": {
+            "pancard": true,
+            "adharcard": true
+        },
+        "experience": [
+            {
+                "company": "HDFC Bank",
+                "duration": 3
+            },
+            {
+                "company": "Reliance",
+                "duration": 2
+            }
+        ]
+    },
+    {
+        "name": "suresh",
+        "age": 21,
+        "class": "B.Sc",
+        "hobbies": [
+            "cricket",
+            "singing"
+        ],
+        "docs": {
+            "pancard": false,
+            "adharcard": true
+        },
+        "experience": [
+            {
+                "company": "Byju's",
+                "duration": 1
+            },
+            {
+                "company": "Wipro",
+                "duration": 2
+            },
+            {
+                "company": "Swiggy",
+                "duration": 1
+            }
+        ]
+    },
+    {
+        "name": "neha",
+        "age": 23,
+        "class": "M.Com",
+        "hobbies": [
+            "yoga",
+            "gardening"
+        ],
+        "docs": {
+            "pancard": true,
+            "adharcard": true
+        },
+        "experience": [
+            {
+                "company": "ICICI Bank",
+                "duration": 2
+            },
+            {
+                "company": "Zomato",
+                "duration": 1
+            }
+        ]
+    },
+    {
+        "name": "rohit",
+        "age": 20,
+        "class": "BCA",
+        "hobbies": [
+            "gaming",
+            "coding"
+        ],
+        "docs": {
+            "pancard": true,
+            "adharcard": false
+        },
+        "experience": [
+            {
+                "company": "Paytm",
+                "duration": 1
+            },
+            {
+                "company": "Ola",
+                "duration": 2
+            },
+            {
+                "company": "Infosys",
+                "duration": 1
+            }
+        ]
+    },
+    {
+        "name": "priya",
+        "age": 18,
+        "class": "12",
+        "hobbies": [
+            "fashion",
+            "music"
+        ],
+        "docs": {
+            "pancard": false,
+            "adharcard": true
+        },
+        "experience": [
+            {
+                "company": "Amazon",
+                "duration": 1
+            },
+            {
+                "company": "Swiggy",
+                "duration": 1
+            }
+        ]
+    },
+    {
+        "name": "amit",
+        "age": 25,
+        "class": "M.Tech",
+        "hobbies": [
+            "cycling",
+            "chess"
+        ],
+        "docs": {
+            "pancard": true,
+            "adharcard": true
+        },
+        "experience": [
+            {
+                "company": "Flipkart",
+                "duration": 2
+            },
+            {
+                "company": "Capgemini",
+                "duration": 2
+            },
+            {
+                "company": "Paytm",
+                "duration": 1
+            }
+        ]
+    },
+    {
+        "name": "sona",
+        "age": 21,
+        "class": "B.A",
+        "hobbies": [
+            "blogging",
+            "travelling"
+        ],
+        "docs": {
+            "pancard": true,
+            "adharcard": false
+        },
+        "experience": [
+            {
+                "company": "Reliance",
+                "duration": 1
+            },
+            {
+                "company": "Ola",
+                "duration": 2
+            }
+        ]
+    }
+]
